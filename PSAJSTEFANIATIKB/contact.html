@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak & Pendaftaran — ByteClub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top bc-navbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <span class="brand-icon"><i class="bi bi-cpu-fill"></i></span>
+        <span class="brand-text">BYTE<span class="accent">CLUB</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-fill me-1"></i>Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html"><i class="bi bi-info-circle-fill me-1"></i>Tentang Kami</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html"><i class="bi bi-envelope-fill me-1"></i>Kontak</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-join" href="contact.html">Gabung Sekarang</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="container py-5 text-center">
+      <div class="section-tag mb-3">// CONTACT_US</div>
+      <h1 class="page-hero-title">Kontak &amp; <span class="accent">Pendaftaran</span></h1>
+      <p class="page-hero-sub">Hubungi kami atau daftarkan dirimu sebagai anggota baru ByteClub</p>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO + FORM -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- LEFT: Contact Info -->
+        <div class="col-12 col-lg-4">
+          <div class="section-tag mb-3">// INFO_KONTAK</div>
+          <h2 class="section-title mb-4">Temukan <span class="accent">Kami</span></h2>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="ci-icon"><i class="bi bi-geo-alt-fill"></i></div>
+              <div class="ci-text">
+                <div class="ci-label">Alamat</div>
+                <div class="ci-value">Ruang Lab Komputer Lt. 2,<br>SMA Nusantara, Jl. Pendidikan No. 1,<br>Sidoarjo, Jawa Timur</div>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="ci-icon"><i class="bi bi-envelope-fill"></i></div>
+              <div class="ci-text">
+                <div class="ci-label">Email</div>
+                <div class="ci-value">byteclub@smanusantara.sch.id</div>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="ci-icon"><i class="bi bi-whatsapp"></i></div>
+              <div class="ci-text">
+                <div class="ci-label">WhatsApp</div>
+                <div class="ci-value">+62 812-3456-7890</div>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="ci-icon"><i class="bi bi-clock-fill"></i></div>
+              <div class="ci-text">
+                <div class="ci-label">Jam Kegiatan</div>
+                <div class="ci-value">Senin – Jumat: 14.00 – 17.00 WIB<br>Sabtu: 08.00 – 12.00 WIB</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Media -->
+          <div class="mt-4">
+            <div class="ci-label mb-3">Ikuti Kami</div>
+            <div class="social-links">
+              <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+              <a href="#" class="social-btn"><i class="bi bi-youtube"></i></a>
+              <a href="#" class="social-btn"><i class="bi bi-github"></i></a>
+              <a href="#" class="social-btn"><i class="bi bi-discord"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Registration Form -->
+        <div class="col-12 col-lg-8">
+          <div class="form-card">
+            <div class="form-card-header mb-4">
+              <div class="section-tag">// FORM_PENDAFTARAN</div>
+              <h3 class="form-title mt-2">Daftar Menjadi Anggota <span class="accent">ByteClub</span></h3>
+              <p class="form-sub">Isi formulir berikut untuk mendaftarkan dirimu. Panitia akan menghubungimu dalam 1x24 jam.</p>
+            </div>
+
+            <form id="registrationForm" novalidate>
+              <!-- Data Pribadi -->
+              <div class="form-section-label mb-3">Data Pribadi</div>
+              <div class="row g-3 mb-3">
+                <div class="col-12 col-md-6">
+                  <label class="bc-label" for="namaLengkap">Nama Lengkap <span class="accent">*</span></label>
+                  <input type="text" class="form-control bc-input" id="namaLengkap" placeholder="Masukkan nama lengkap" required />
+                  <div class="invalid-feedback">Nama lengkap wajib diisi.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="bc-label" for="email">Email Aktif <span class="accent">*</span></label>
+                  <input type="email" class="form-control bc-input" id="email" placeholder="nama@email.com" required />
+                  <div class="invalid-feedback">Masukkan email yang valid.</div>
+                </div>
+              </div>
+
+              <div class="row g-3 mb-3">
+                <div class="col-12 col-md-6">
+                  <label class="bc-label" for="noHp">No. WhatsApp <span class="accent">*</span></label>
+                  <input type="tel" class="form-control bc-input" id="noHp" placeholder="08xxxxxxxxxx" required />
+                  <div class="invalid-feedback">Nomor WA wajib diisi.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="bc-label" for="kelas">Kelas <span class="accent">*</span></label>
+                  <select class="form-select bc-input" id="kelas" required>
+                    <option value="" disabled selected>Pilih Kelas</option>
+                    <option value="x-ipa1">X IPA 1</option>
+                    <option value="x-ipa2">X IPA 2</option>
+                    <option value="x-ipa3">X IPA 3</option>
+                    <option value="x-ips1">X IPS 1</option>
+                    <option value="x-ips2">X IPS 2</option>
+                    <option value="xi-ipa1">XI IPA 1</option>
+                    <option value="xi-ipa2">XI IPA 2</option>
+                    <option value="xi-ipa3">XI IPA 3</option>
+                    <option value="xi-ips1">XI IPS 1</option>
+                    <option value="xi-ips2">XI IPS 2</option>
+                  </select>
+                  <div class="invalid-feedback">Kelas wajib dipilih.</div>
+                </div>
+              </div>
+
+              <!-- Pilihan Divisi -->
+              <div class="form-section-label mb-3 mt-4">Pilihan Divisi</div>
+              <div class="row g-3 mb-3">
+                <div class="col-12 col-md-6">
+                  <label class="bc-label" for="divisiPilihan1">Divisi Pilihan 1 <span class="accent">*</span></label>
+                  <select class="form-select bc-input" id="divisiPilihan1" required>
+                    <option value="" disabled selected>Pilih Divisi Utama</option>
+                    <option value="webdev">Web Development</option>
+                    <option value="ai">Artificial Intelligence</option>
+                    <option value="cybersec">Cyber Security</option>
+                    <option value="uiux">UI/UX Design</option>
+                    <option value="datascience">Data Science</option>
+                    <option value="mobile">Mobile Development</option>
+                    <option value="gamedev">Game Development</option>
+                    <option value="networking">Networking</option>
+                  </select>
+                  <div class="invalid-feedback">Divisi pilihan 1 wajib dipilih.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="bc-label" for="divisiPilihan2">Divisi Pilihan 2</label>
+                  <select class="form-select bc-input" id="divisiPilihan2">
+                    <option value="" selected>Pilih Divisi Alternatif (Opsional)</option>
+                    <option value="webdev">Web Development</option>
+                    <option value="ai">Artificial Intelligence</option>
+                    <option value="cybersec">Cyber Security</option>
+                    <option value="uiux">UI/UX Design</option>
+                    <option value="datascience">Data Science</option>
+                    <option value="mobile">Mobile Development</option>
+                    <option value="gamedev">Game Development</option>
+                    <option value="networking">Networking</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Pengalaman -->
+              <div class="form-section-label mb-3 mt-4">Latar Belakang</div>
+              <div class="mb-3">
+                <label class="bc-label" for="pengalaman">Tingkat Pengalaman <span class="accent">*</span></label>
+                <select class="form-select bc-input" id="pengalaman" required>
+                  <option value="" disabled selected>Pilih tingkat pengalamanmu</option>
+                  <option value="beginner">Pemula — Baru mulai belajar teknologi</option>
+                  <option value="intermediate">Menengah — Sudah punya dasar coding</option>
+                  <option value="advanced">Mahir — Sudah berpengalaman di bidang IT</option>
+                </select>
+                <div class="invalid-feedback">Tingkat pengalaman wajib dipilih.</div>
+              </div>
+
+              <div class="mb-3">
+                <label class="bc-label" for="motivasi">Motivasi Bergabung <span class="accent">*</span></label>
+                <textarea class="form-control bc-input" id="motivasi" rows="4" placeholder="Ceritakan alasanmu ingin bergabung dengan ByteClub dan apa yang ingin kamu pelajari..." required></textarea>
+                <div class="invalid-feedback">Motivasi wajib diisi.</div>
+              </div>
+
+              <!-- Skills Checkbox -->
+              <div class="mb-4">
+                <label class="bc-label d-block mb-2">Skill yang Sudah Dikuasai (Boleh lebih dari satu)</label>
+                <div class="row g-2">
+                  <div class="col-6 col-md-4">
+                    <div class="form-check bc-check">
+                      <input class="form-check-input" type="checkbox" id="skillHtml" value="html">
+                      <label class="form-check-label" for="skillHtml">HTML/CSS</label>
+                    </div>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <div class="form-check bc-check">
+                      <input class="form-check-input" type="checkbox" id="skillJs" value="js">
+                      <label class="form-check-label" for="skillJs">JavaScript</label>
+                    </div>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <div class="form-check bc-check">
+                      <input class="form-check-input" type="checkbox" id="skillPy" value="python">
+                      <label class="form-check-label" for="skillPy">Python</label>
+                    </div>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <div class="form-check bc-check">
+                      <input class="form-check-input" type="checkbox" id="skillLinux" value="linux">
+                      <label class="form-check-label" for="skillLinux">Linux</label>
+                    </div>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <div class="form-check bc-check">
+                      <input class="form-check-input" type="checkbox" id="skillFigma" value="figma">
+                      <label class="form-check-label" for="skillFigma">Figma/Design</label>
+                    </div>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <div class="form-check bc-check">
+                      <input class="form-check-input" type="checkbox" id="skillNone" value="none">
+                      <label class="form-check-label" for="skillNone">Belum ada</label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Persetujuan -->
+              <div class="mb-4">
+                <div class="form-check bc-check">
+                  <input class="form-check-input" type="checkbox" id="agreement" required>
+                  <label class="form-check-label" for="agreement">
+                    Saya menyetujui <a href="#" class="accent-link">Syarat & Ketentuan</a> ByteClub dan berkomitmen untuk aktif berpartisipasi dalam kegiatan klub.
+                  </label>
+                  <div class="invalid-feedback">Kamu harus menyetujui ketentuan ini.</div>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-hero-primary w-100 btn-lg">
+                <i class="bi bi-send-fill me-2"></i>Kirim Pendaftaran
+              </button>
+            </form>
+
+            <!-- Success Message (hidden by default) -->
+            <div id="successMsg" class="success-msg d-none mt-4">
+              <div class="success-icon"><i class="bi bi-check-circle-fill"></i></div>
+              <h4>Pendaftaran Berhasil Dikirim!</h4>
+              <p>Terima kasih telah mendaftar. Tim ByteClub akan menghubungimu melalui WhatsApp atau email dalam 1x24 jam.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOOGLE MAPS -->
+  <section class="py-5 pt-0">
+    <div class="container">
+      <div class="section-header mb-4">
+        <div class="section-tag">// LOKASI</div>
+        <h2 class="section-title">Temukan Kami di Peta</h2>
+      </div>
+      <div class="map-wrapper">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.826474893454!2d112.71878087496948!3d-7.446715592564086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7e4b2b5b2b5b5%3A0x1234567890abcdef!2sSidoarjo%2C%20Jawa%20Timur!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+          width="100%"
+          height="400"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Lokasi SMA Nusantara">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-5 pt-0">
+    <div class="container">
+      <div class="section-header mb-4 text-center">
+        <div class="section-tag">// FAQ</div>
+        <h2 class="section-title">Pertanyaan yang Sering Ditanyakan</h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-8">
+          <div class="accordion bc-accordion" id="faqAccordion">
+            <div class="accordion-item bc-acc-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button bc-acc-btn" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  Apakah ada biaya pendaftaran?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body bc-acc-body">
+                  Pendaftaran anggota ByteClub <strong>sepenuhnya gratis</strong>. Kami percaya bahwa akses terhadap pendidikan teknologi tidak boleh dibatasi oleh biaya.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item bc-acc-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button bc-acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  Apakah harus punya pengalaman coding terlebih dahulu?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body bc-acc-body">
+                  Tidak sama sekali! ByteClub menerima anggota dari semua tingkat pengalaman. Kami memiliki program khusus untuk pemula yang akan membimbingmu dari nol.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item bc-acc-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button bc-acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  Berapa komitmen waktu yang dibutuhkan?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body bc-acc-body">
+                  Minimal 2-3 kali pertemuan per minggu sesuai jadwal divisi. Setiap sesi berlangsung sekitar 2 jam. Kami sangat menghargai konsistensi dan dedikasi anggota.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item bc-acc-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button bc-acc-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  Kapan batas akhir pendaftaran?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body bc-acc-body">
+                  Penerimaan anggota baru tahun ajaran 2025/2026 dibuka hingga <strong>31 Agustus 2025</strong>. Segera daftarkan dirimu sebelum kuota penuh!
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bc-footer py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="footer-brand mb-3">
+            <i class="bi bi-cpu-fill me-2 accent"></i>BYTE<span class="accent">CLUB</span>
+          </div>
+          <p class="footer-desc">Klub Komputer SMA Nusantara — Membentuk generasi inovator digital yang siap menghadapi tantangan masa depan.</p>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6 class="footer-head">Navigasi</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang Kami</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h6 class="footer-head">Divisi</h6>
+          <ul class="footer-links">
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Artificial Intelligence</a></li>
+            <li><a href="#">Cyber Security</a></li>
+            <li><a href="#">UI/UX Design</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-3">
+          <h6 class="footer-head">Ikuti Kami</h6>
+          <div class="social-links">
+            <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-github"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-discord"></i></a>
+          </div>
+          <p class="footer-contact mt-3"><i class="bi bi-envelope-fill me-2 accent"></i>byteclub@smanusantara.sch.id</p>
+        </div>
+      </div>
+      <hr class="footer-hr mt-4 mb-3" />
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="footer-copy mb-0">&copy; 2025 ByteClub — SMA Nusantara. All rights reserved.</p>
+        <p class="footer-copy mb-0 accent">// BUILT_WITH_<span style="color:#fff">PASSION</span> + CODE</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Form Validation
+    const form = document.getElementById('registrationForm');
+    const successMsg = document.getElementById('successMsg');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        form.classList.add('was-validated');
+        return;
+      }
+      form.style.display = 'none';
+      successMsg.classList.remove('d-none');
+    });
+  </script>
+</body>
+</html>
